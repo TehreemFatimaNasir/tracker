@@ -1,6 +1,10 @@
 # expensetracker
 
-A new Flutter project.
+A new Flutte
+
+https://github.com/user-attachments/assets/b1089b02-78ab-401b-9a5d-1dee9ec2d2b6
+
+r project.
 
 ## Getting Started
 
